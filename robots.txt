@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /_daten/
+Sitemap: https://derberti-dot.github.io/sitemap.xml
